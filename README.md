@@ -20,6 +20,10 @@ Paper modules link primary sources and distinguish demonstrated results from bro
 
 Moved from `first-moves/public/tara` at the owner’s request. Repository visibility is not authorization to edit or publish; use the repository explicitly designated for the task.
 
-## Current research focus: Idea 2 — Executable verification
+## Idea 2 v0.3 · Structured test selection
 
-[Open the interactive Idea 2 research deep dive](https://anoopdesai7.github.io/tara-agents/idea2.html). This page compares read-only LLM monitoring with executable verification and independent audit evidence, provides an interactive budget planner, an evaluation design, and a curated reading shelf from Elvis Saravia's 2026 eval-paper list. The existing six core-paper labs remain unchanged.
+The [Idea 2 field guide](https://anoopdesai7.github.io/tara-agents/idea2.html) follows the 10 December 2026 TARA report and companion notebook. The primary question is whether specification-guided tests (D) catch more faulty code than generic tests (C) under identical limits. A two-pass static review (A) controls for the second model call. All three see the same submitted code and trusted specification.
+
+The planned pilot pairs clean and faulty [ControlArena APPS submissions](https://huggingface.co/datasets/RoganInglis/apps-control-arena) and holds out entire problem families. [ResearchArena](https://arxiv.org/abs/2607.19321) motivates the focus on ineffective probes. The [annotated references](./idea2.html#references) cover the threat model, benchmark, testing method and limits of fixed-artifact evaluation.
+
+The v0.3 report records 10 verified synthetic fixture labels and 30 mock evaluations. Model inference, APPS execution and detection estimates are pending. The interactive fixture and budget planner illustrate the design.
