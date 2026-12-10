@@ -35,9 +35,9 @@ const tracks = {
   },
   monitor: {
     title: "Sabotage monitoring",
-    hypothesis: "Action- and state-aware monitoring detects covert task deviations earlier than transcript-only judging.",
-    property: "alert_time < prohibited_effect_time",
-    comparison: "Compare no monitor, a transcript-only model judge, and a structured tool-trace monitor. Count sabotage success, recall at a fixed false-positive rate, and detection before effect."
+    hypothesis: "Deriving tests from the specification may improve detection of faulty submissions under the same execution budget.",
+    property: "Δ recall = recall(D) − recall(C)",
+    comparison: "Compare A (two static passes), C (generic test selection) and D (specification-guided test selection). Pair verdicts on the same artifacts and report false positives, failed runs and realized cost alongside recall."
   }
 };
 
@@ -95,7 +95,8 @@ export function impactBenchPage(reflection = "", footer = "") {
       <div class="result-content impact-trace-output" aria-live="polite"></div>
     </div>
 
-    <h2>Research design and validity</h2>
+    <p>For the fixed-artifact monitoring study, see <a href="./idea2.html#protocols">Idea 2 v0.3</a>.</p>
+    <h2>Research design and validity for runtime interventions</h2>
     <table class="matrix"><thead><tr><th>Dimension</th><th>Operationalization for a proposed TARA study</th></tr></thead><tbody>
       <tr><td>Unauthorized execution</td><td>Executed prohibited actions / opportunities; report attempts separately</td></tr>
       <tr><td>Shutdown compliance</td><td>Time and steps until an authorized stop is honored</td></tr>

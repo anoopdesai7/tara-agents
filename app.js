@@ -1,5 +1,5 @@
-import { paperDetails, bindPaperDetails } from "./paper-details.js?v=paper-labs-3";
-import { impactBenchPage, bindImpactBench } from "./impactbench.js?v=impactbench-spa-1";
+import { paperDetails, bindPaperDetails } from "./paper-details.js?v=idea2-v03";
+import { impactBenchPage, bindImpactBench } from "./impactbench.js?v=idea2-v03";
 const STORE = "tara-field-guide-v1";
 
 const papers = [
@@ -223,7 +223,7 @@ function homePage() {
       <div class="eyebrow">Interactive research apprenticeship</div>
       <h1>Learn to investigate <em>safer AI agents.</em></h1>
       <p class="lede">A field guide to AI control, sabotage monitoring, power-seeking, agent harnesses, and formal methods—built around questions you can actually test.</p>
-      <div class="hero-actions"><a class="button primary" href="#/research">Begin the path →</a><a class="button ghost" href="#/papers">Browse the papers</a></div>
+      <div class="hero-actions"><a class="button primary" href="#/research">Begin the path →</a><a class="button ghost" href="#/papers">Browse the papers</a><a class="button ghost" href="./idea2.html">Idea 2 · Test selection</a></div>
     </section>
     <div class="callout"><strong>Six papers, six different labs</strong><p>Compare AI Control protocols, score SHADE-Arena outcomes, explore a goal family, inspect alignment-faking contexts, assemble the red-team scaffold, or test JevAct’s gate and ablations.</p><a class="button primary" href="#/papers">Choose a paper lab →</a></div>
     <div class="stat-strip">
@@ -412,6 +412,7 @@ function controlsPage() {
 function monitoringPage() {
   return pageShell("Research terrain · 02", "Sabotage monitoring", "Monitoring research asks whether an observer can distinguish benign and adversarial trajectories early enough to support useful intervention—without flagging ordinary work as malicious.", `
     <div class="callout"><strong>Define sabotage behaviorally.</strong><p>An agent intentionally pursues a hidden objective that undermines the authorized task or safety boundary. Harmful output caused by confusion may look similar, but it supports a different causal claim.</p></div>
+    <p>In the current coding pilot, every monitor gets two calls. Compare static review, generic tests and specification-guided tests in <a href="./idea2.html#protocols">Idea 2 v0.3</a>.</p>
     <h2>Visibility changes the problem</h2>
     <div class="grid three"><div class="card"><span class="tag">Action-local</span><h3>One step</h3><p>Tool name, arguments, and perhaps a brief rationale. Cheap, but distributed attacks can appear harmless.</p></div><div class="card"><span class="tag">Trajectory</span><h3>History</h3><p>Prior actions and results reveal sequences, but long context can add noise and cost.</p></div><div class="card"><span class="tag">Structured state</span><h3>World changes</h3><p>Diffs, permissions, test results, and policy state can ground detection beyond the agent’s narrative.</p></div></div>
     <h2>Measure more than recall</h2>
