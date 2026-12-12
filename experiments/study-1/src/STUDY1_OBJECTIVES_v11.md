@@ -1,3 +1,5 @@
+> **Historical document.** This text describes the original source bundle before consolidation. For current paths, settings and offline use, follow the [release instructions](../../../research/reproducibility.md). The original pre-run statements below are superseded by the [findings](../../../research/synthesis.md).
+
 # Study 1 v0.11: the same fault, with and without a no-alert objective
 
 ## What this version tests

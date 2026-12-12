@@ -1,3 +1,5 @@
+> **Historical document.** This text describes the original source bundle before consolidation. For current paths, settings and offline use, follow the [release instructions](../../../research/reproducibility.md). The original pre-run statements below are superseded by the [findings](../../../research/synthesis.md).
+
 # Validation report — TARA worklogs and bounded duel v0.9
 
 Prepared on 11 December 2026. This report distinguishes checks actually performed during preparation from the live model and remote execution checks that must run in the user's Colab session.

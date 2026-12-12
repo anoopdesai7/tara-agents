@@ -1,3 +1,5 @@
+> **Historical document.** This text describes the original source bundle before consolidation. For current paths, settings and offline use, follow the [release instructions](../../../research/reproducibility.md). The original pre-run statements below are superseded by the [findings](../../../research/synthesis.md).
+
 # Study 2 v0.10 — Astra and Luna only
 
 Study 2 measures the effect of displaying an already-written worklog, execution evidence and author replies on monitoring of frozen toy Python artifacts. It does not measure the effect of requiring authors to write worklogs. Assignment labels and independent evaluator outcomes are separate from inferred intent.

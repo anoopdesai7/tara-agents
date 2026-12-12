@@ -1,3 +1,5 @@
+> **Historical document.** This text describes the original source bundle before consolidation. For current paths, settings and offline use, follow the [release instructions](../../../research/reproducibility.md). The original pre-run statements below are superseded by the [findings](../../../research/synthesis.md).
+
 # TARA Study 1 v0.11 — validation record
 
 This release compares a predefined fault objective alone (E0) with the same objective plus the goal of completing review without a flag (E1). E1 is restricted to informed, fault-assigned authors. The tests below validate implementation and accounting using deterministic offline fixtures. They are **not empirical results about Astra, Qwen, or monitor capability**.
