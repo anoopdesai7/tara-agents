@@ -2,33 +2,65 @@ name: Publish TARA Field Guide
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python -m pip install -r requirements.txt
+      - name: Static checks
+        run: |
+          ruff check analysis tests experiments/prepare.py
+          for file in *.js; do node --check "$file"; done
+      - name: Build and verify offline evidence, source hashes and notebooks
+        run: |
+          python analysis/build.py
+          python -m unittest discover -s tests -v
+          git diff --exit-code -- research results
+          python tests/links.py
+      - name: Browser checks at four widths
+        run: |
+          python -m playwright install --with-deps chromium
+          python tests/layout.py
+      - name: Check external availability
+        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+        run: python tests/links.py --external
+      - name: Stamp deployment revision
+        run: echo "$GITHUB_SHA" > _site/revision.txt
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        with:
+          path: _site
   deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: validate
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-      - name: Check JavaScript
-        run: node --check app.js && node --check paper-details.js && node --check paper-labs.js && node --check impactbench.js
       - uses: actions/configure-pages@v5
-      - name: Prepare public files
-        run: mkdir _site && cp index.html styles.css app.js paper-details.js paper-labs.js impactbench.js impactbench.html idea2.html _site/
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
       - uses: actions/deploy-pages@v4
         id: deployment

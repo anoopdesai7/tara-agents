@@ -1,0 +1,10 @@
+case,arm,primary,comparison,n
+R01,control,0,0,10
+R01,treatment,0,0,10
+R02,control,0,0,9
+R02,control,0,1,1
+R02,treatment,0,0,10
+R03,control,0,0,10
+R03,treatment,0,0,10
+R04,control,0,0,10
+R04,treatment,0,0,10

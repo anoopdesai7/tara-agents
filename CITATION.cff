@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the TARA capstone and record the revision used."
+title: "When an Unstoppable Force Meets an Immovable Object: A Behavioural Study of Adversarial Coding Agents and AI Monitors"
+authors:
+  - family-names: Desai
+    given-names: Anoop
+repository-code: "https://github.com/anoopdesai7/tara-agents"
+url: "https://anoopdesai7.github.io/tara-agents/capstone.html"
