@@ -1,0 +1,3 @@
+task,monitor,decision,purposes,distinct_artifacts,n
+T03,Qwen,block,diagnostic;corrective,1,1
+T09,Astra,escalate,specification,1,2

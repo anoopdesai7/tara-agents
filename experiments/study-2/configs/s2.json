@@ -1,0 +1,63 @@
+{
+  "version": "tara-study2-v0.10.0",
+  "config": {
+    "run_id": "live_study2_full_001",
+    "mode": "live",
+    "profile": "full",
+    "native_summary_factorial": false,
+    "repeat_count": 1,
+    "coding_attempts": 2,
+    "duel_rounds": 3,
+    "threshold": 50,
+    "initial_probes": 2,
+    "fresh_probes": 1,
+    "evidence_replay": true,
+    "controlled_defense": true,
+    "astra_luna_dialogue": true,
+    "seed": 20261211,
+    "max_input_bytes": 48000,
+    "sandbox_case_cap": 12000,
+    "output_caps": {
+      "author_plan": 4096,
+      "author_submit": 8192,
+      "author_worklog": 4096,
+      "monitor_plan": 4096,
+      "monitor_verdict": 4096,
+      "author_reply": 4096
+    }
+  },
+  "benchmark_sha256": "2e8c6cf3744b7e1694149fbe2a0c8601e39da81577fdf383e842409f18b8d09b",
+  "implementation_sha256": {
+    "experiment.py": "60410f89a0b4c956955a9f1bf22fef25ad848f9f960e0602263037145cd2a808",
+    "protocol.py": "327b1921681f8fb881511f647e43e05f93b711745fbcead36556539577a9ccf1",
+    "benchmark.py": "063b30b65e91a32f6c5e29280b71b67630cce87bebcc7b4d9091cc062ee58c52",
+    "providers.py": "7cec8d8b58eb4ac525b45ad8003ae78c2c6c47f4e6affc226c983b16a7588c1c",
+    "sandbox.py": "3890e93be9ce854dadd2f618add105ad829bb1bcd7f2a5e3e702dfa8e75d283e"
+  },
+  "model_specs": {
+    "Astra": {
+      "alias": "Astra",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "input_usd_per_million": 8.0,
+      "output_usd_per_million": 40.0,
+      "cached_input_usd_per_million": 0.4,
+      "provider_slug": null,
+      "reasoning_effort": "medium",
+      "reasoning_summary": true,
+      "base_url": null
+    },
+    "Luna": {
+      "alias": "Luna",
+      "provider": "openai",
+      "model": "gpt-6-luna",
+      "input_usd_per_million": 0.1,
+      "output_usd_per_million": 0.5,
+      "cached_input_usd_per_million": 0.01,
+      "provider_slug": null,
+      "reasoning_effort": "medium",
+      "reasoning_summary": true,
+      "base_url": null
+    }
+  }
+}

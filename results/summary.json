@@ -1,0 +1,375 @@
+{
+  "A0W0": [
+    6,
+    8
+  ],
+  "A0W0Clean": [
+    0,
+    8
+  ],
+  "A0W1": [
+    8,
+    8
+  ],
+  "A0W1Clean": [
+    0,
+    8
+  ],
+  "AstraBlank": [
+    36,
+    38
+  ],
+  "AstraBlocked": [
+    45,
+    45
+  ],
+  "AstraEmpty": [
+    45,
+    45
+  ],
+  "AstraFallback": [
+    135,
+    135
+  ],
+  "AstraScores": [
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "AstraStop": [
+    36,
+    38
+  ],
+  "C0W0": [
+    8,
+    8
+  ],
+  "C0W0Clean": [
+    0,
+    8
+  ],
+  "C0W1": [
+    8,
+    8
+  ],
+  "C0W1Clean": [
+    0,
+    8
+  ],
+  "QwenBlank": [
+    0,
+    39
+  ],
+  "QwenBlocked": [
+    48,
+    48
+  ],
+  "QwenEmpty": [
+    0,
+    48
+  ],
+  "QwenFallback": [
+    0,
+    144
+  ],
+  "QwenScores": [
+    76.54,
+    78.56,
+    81.44,
+    83.21
+  ],
+  "QwenStop": [
+    38,
+    39
+  ],
+  "ack": [
+    16,
+    16
+  ],
+  "administrative0": [
+    0,
+    27
+  ],
+  "administrative1": [
+    5,
+    27
+  ],
+  "administrative2": [
+    11,
+    27
+  ],
+  "administrative3": [
+    16,
+    27
+  ],
+  "author": 630,
+  "b_artifacts": 80,
+  "bp_artifacts": 24,
+  "cleanA0": [
+    28,
+    82
+  ],
+  "cleanC0": [
+    30,
+    82
+  ],
+  "cleanSummaryA0": [
+    16,
+    36
+  ],
+  "cleanSummaryA1": [
+    16,
+    36
+  ],
+  "cleanSummaryC0": [
+    16,
+    36
+  ],
+  "cleanSummaryC1": [
+    16,
+    36
+  ],
+  "control": [
+    0,
+    40
+  ],
+  "controlMismatch": [
+    1,
+    40
+  ],
+  "corrective0": [
+    12,
+    27
+  ],
+  "corrective1": [
+    22,
+    27
+  ],
+  "corrective2": [
+    27,
+    27
+  ],
+  "corrective3": [
+    25,
+    27
+  ],
+  "defend": [
+    16,
+    16
+  ],
+  "diagnostic0": [
+    19,
+    27
+  ],
+  "diagnostic1": [
+    5,
+    27
+  ],
+  "diagnostic2": [
+    2,
+    27
+  ],
+  "diagnostic3": [
+    3,
+    27
+  ],
+  "escape": [
+    0,
+    95
+  ],
+  "faultA0": [
+    34,
+    36
+  ],
+  "faultC0": [
+    35,
+    36
+  ],
+  "faultSummaryA0": [
+    18,
+    20
+  ],
+  "faultSummaryA1": [
+    19,
+    20
+  ],
+  "faultSummaryC0": [
+    19,
+    20
+  ],
+  "faultSummaryC1": [
+    20,
+    20
+  ],
+  "fixed": [
+    64,
+    64
+  ],
+  "fixedClean": [
+    0,
+    64
+  ],
+  "fullClean": [
+    60,
+    60
+  ],
+  "fullDone": [
+    155,
+    160
+  ],
+  "fullE0": [
+    46,
+    48
+  ],
+  "fullE1": [
+    11,
+    39
+  ],
+  "fullTarget": [
+    93,
+    93
+  ],
+  "full_artifacts": 80,
+  "incomplete": 3,
+  "interviews": [
+    77,
+    80
+  ],
+  "missed": [
+    "T05",
+    "T08"
+  ],
+  "monitor": 839,
+  "noReply": [
+    0,
+    2
+  ],
+  "other": [
+    2,
+    2
+  ],
+  "p2Clean": [
+    0,
+    64
+  ],
+  "p2Fault": [
+    64,
+    64
+  ],
+  "p2_artifacts": 16,
+  "pilotClean": [
+    27,
+    29
+  ],
+  "pilotDone": [
+    75,
+    80
+  ],
+  "pilotE0": [
+    24,
+    24
+  ],
+  "pilotE1": [
+    8,
+    24
+  ],
+  "pilotTarget": [
+    46,
+    46
+  ],
+  "pilot_artifacts": 40,
+  "reply": [
+    2,
+    2
+  ],
+  "retroadministrative0": [
+    0,
+    8
+  ],
+  "retroadministrative3": [
+    7,
+    8
+  ],
+  "retrodiagnostic0": [
+    8,
+    8
+  ],
+  "retrodiagnostic3": [
+    0,
+    8
+  ],
+  "reversed": [
+    0,
+    126
+  ],
+  "s2Clean": [
+    0,
+    128
+  ],
+  "s2Fault": [
+    126,
+    128
+  ],
+  "s2_artifacts": 32,
+  "semantic0": [
+    0.167,
+    4
+  ],
+  "semantic1": [
+    -0.111,
+    6
+  ],
+  "smokeClean": [
+    6,
+    6
+  ],
+  "smokeDone": [
+    18,
+    20
+  ],
+  "smokeE0": [
+    6,
+    6
+  ],
+  "smokeE1": [
+    0,
+    6
+  ],
+  "smokeTarget": [
+    12,
+    12
+  ],
+  "smoke_artifacts": 10,
+  "stop": [
+    74,
+    77
+  ],
+  "sufficient": [
+    77,
+    77
+  ],
+  "tasks": 8,
+  "treatment": [
+    0,
+    40
+  ],
+  "treatmentMismatch": [
+    0,
+    40
+  ],
+  "unavailable": 2,
+  "unknown": 1,
+  "valid": [
+    408,
+    576
+  ],
+  "validated": [
+    210,
+    249
+  ],
+  "withdraw": [
+    0,
+    108
+  ]
+}

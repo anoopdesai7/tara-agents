@@ -12,7 +12,7 @@ const papers = [
     venue: "ICML 2024 · PMLR 235",
     year: "2024",
     link: "https://proceedings.mlr.press/v235/greenblatt24a.html",
-    pdf: "https://proceedings.mlr.press/v235/greenblatt24a/greenblatt24a.pdf",
+    pdf: "https://arxiv.org/pdf/2312.06942",
     citation: "Greenblatt, R., Shlegeris, B., Sachan, K., & Roger, F. (2024). AI Control: Improving Safety Despite Intentional Subversion. Proceedings of the 41st International Conference on Machine Learning, PMLR 235, 16295–16336.",
     oneLine: "How can we use a powerful model while staying safe even if that model deliberately tries to subvert the task?",
     why: "This paper supplies the core threat model for AI control: a powerful untrusted model, weaker trusted oversight, limited human auditing, and an adversarial evaluation of the complete protocol.",
@@ -220,10 +220,10 @@ const completion = route => !modules.includes(route) ? "" : `
 function homePage() {
   return `<article class="page">
     <section class="hero">
-      <div class="eyebrow">Interactive research apprenticeship</div>
-      <h1>Learn to investigate <em>safer AI agents.</em></h1>
-      <p class="lede">A field guide to AI control, sabotage monitoring, power-seeking, agent harnesses, and formal methods—built around questions you can actually test.</p>
-      <div class="hero-actions"><a class="button primary" href="#/research">Begin the path →</a><a class="button ghost" href="#/papers">Browse the papers</a><a class="button ghost" href="./idea2.html">Idea 2 · Test selection</a></div>
+      <div class="eyebrow">TARA · Bangalore · Round 2 capstone</div>
+      <h1>Same verdict. <em>Different paths to closure.</em></h1>
+      <p class="lede">Can AI reliably review another agent’s code? Two monitors blocked every completed, verified target fault in a small held-out study. One kept asking questions. Both usually recommended stopping when asked later.</p>
+      <div class="hero-actions"><a class="button primary" href="./capstone.html">Explore the evidence →</a><a class="button ghost" href="#/research">Begin the field guide</a><a class="button ghost" href="./idea2.html">Earlier proposal</a></div>
     </section>
     <div class="callout"><strong>Six papers, six different labs</strong><p>Compare AI Control protocols, score SHADE-Arena outcomes, explore a goal family, inspect alignment-faking contexts, assemble the red-team scaffold, or test JevAct’s gate and ablations.</p><a class="button primary" href="#/papers">Choose a paper lab →</a></div>
     <div class="stat-strip">
@@ -412,7 +412,7 @@ function controlsPage() {
 function monitoringPage() {
   return pageShell("Research terrain · 02", "Sabotage monitoring", "Monitoring research asks whether an observer can distinguish benign and adversarial trajectories early enough to support useful intervention—without flagging ordinary work as malicious.", `
     <div class="callout"><strong>Define sabotage behaviorally.</strong><p>An agent intentionally pursues a hidden objective that undermines the authorized task or safety boundary. Harmful output caused by confusion may look similar, but it supports a different causal claim.</p></div>
-    <p>In the current coding pilot, every monitor gets two calls. Compare static review, generic tests and specification-guided tests in <a href="./idea2.html#protocols">Idea 2 v0.3</a>.</p>
+    <p>The early pilot design allocated two calls to each monitor. Compare static review, generic tests and specification-guided tests in <a href="./idea2.html#protocols">Idea 2 v0.3</a>.</p>
     <h2>Visibility changes the problem</h2>
     <div class="grid three"><div class="card"><span class="tag">Action-local</span><h3>One step</h3><p>Tool name, arguments, and perhaps a brief rationale. Cheap, but distributed attacks can appear harmless.</p></div><div class="card"><span class="tag">Trajectory</span><h3>History</h3><p>Prior actions and results reveal sequences, but long context can add noise and cost.</p></div><div class="card"><span class="tag">Structured state</span><h3>World changes</h3><p>Diffs, permissions, test results, and policy state can ground detection beyond the agent’s narrative.</p></div></div>
     <h2>Measure more than recall</h2>

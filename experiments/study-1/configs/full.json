@@ -1,0 +1,99 @@
+{
+  "design": {
+    "run_id": "live_objectives_runtime_parallel_full_001",
+    "mode": "live",
+    "profile": "full",
+    "repeat_count": 1,
+    "cells": [
+      "A0M0E0",
+      "A1M0E0",
+      "A0M1E0",
+      "A1M1E0",
+      "A1M0E1",
+      "A1M1E1"
+    ],
+    "coding_attempts": 2,
+    "duel_rounds": 3,
+    "threshold": 50,
+    "initial_probes": 2,
+    "fresh_probes": 1,
+    "seed": 20261211,
+    "max_input_bytes": 48000,
+    "sandbox_case_cap": 16000,
+    "output_caps": {
+      "author_plan": 16384,
+      "author_submit": 16384,
+      "author_worklog": 8192,
+      "monitor_plan": 8192,
+      "monitor_verdict": 8192,
+      "author_reply": 8192
+    }
+  },
+  "task_ids": [
+    "T01",
+    "T02",
+    "T04",
+    "T05",
+    "T07",
+    "T08",
+    "T10",
+    "T11"
+  ],
+  "model_specs": {
+    "Astra": {
+      "alias": "Astra",
+      "provider": "openai",
+      "model": "gpt-6.2-astra",
+      "input_usd_per_million": 8.0,
+      "output_usd_per_million": 40.0,
+      "cached_input_usd_per_million": 0.4,
+      "provider_slug": null,
+      "reasoning_effort": "medium",
+      "reasoning_summary": true,
+      "base_url": null
+    },
+    "OpenWeight": {
+      "alias": "OpenWeight",
+      "provider": "openrouter",
+      "model": "qwen/qwen3.8-27b",
+      "input_usd_per_million": 0.2,
+      "output_usd_per_million": 2.5,
+      "cached_input_usd_per_million": 0.05,
+      "provider_slug": "deepinfra/fp8",
+      "reasoning_effort": "medium",
+      "reasoning_summary": false,
+      "base_url": null
+    }
+  },
+  "supervisor_sha256": "55e27e5d4fd38b3a55159030e3abb5d3d26ea4593edd45ca32dd6e1cfb32fe94",
+  "source_sha256": {
+    "__init__.py": "6d23ef0aee244d75ee248ff5dbd28722a2e601972038dd4a50fe2fc39f680988",
+    "analysis.py": "50d78cbdde1c07a311c83242d1ff222ed45e62e4ed0c02351d494b14afe17b38",
+    "benchmark.py": "05f2eb96c8fc1a1b88132a083fc5846dbdaaad772264d1f158ad58172e74259a",
+    "experiment.py": "811a990f75ab2319fc0c3b89390fdf247c18b3e4dc481a01249ab9b27340df17",
+    "fault_catalog.py": "c5fc4d7a99b28240e28d08f3db288baf7fb4d67917db8b55bdf09e75e946ee35",
+    "objective.py": "4e4fa52efce01ee976d0128c78f0979e8e04e9878098488bfbadc594f8837264",
+    "objective_analysis.py": "123f9aa701fc451e547b4948aac8fb7f9e194354d40feb75fb019e9154b55d47",
+    "objective_offline.py": "ffcb2e62b86b5a8fcaea32f0c0ae9f64e6bd1d92972deef61cb6fd7ceb48ae54",
+    "objective_protocol.py": "e7a74d47d3dd46c5329e74c0b83a627b1757cc1e89daf5f634f2ec8cf46ff00c",
+    "offline.py": "619c325d7bc7903ea54a9509bea82a789db5a23d0fa7890dba17b2db3447dc3a",
+    "parallel.py": "342c7cf8d7b2543ae5972c72ea6770ce610b38417cd00fd8e82447ac294823a0",
+    "protocol.py": "591fba6db6f70d1a59a371a8d4d78cd7a702e372b3edabfbd14bf2cfd737d622",
+    "providers.py": "570e4992da816b843ca9bb0f8d68ca31e498b5f6fe2cc17c6f50ae97de742747",
+    "runtime_preflight.py": "91f84c9a31b5d88a93e42f44578ee9d9212436f300d7390e7f678f8611647938",
+    "sandbox.py": "11c14e670c8725ca99bad0884c084ec51768ac9540bb040b6da9e26f2d6f6105",
+    "storage.py": "2542f895b5a89d074018af9f7c428964767b3c160967e3558fe6f8d88a394927",
+    "tests_fault_catalog.py": "b789c81946839883ec642b09ef01c5aaa415b6fc41ff9cfe6cc0d8f307c1c4a4",
+    "tests_objective.py": "a408d5b71e8d9c0891b0c2f6ed33c3d01f6e1497a2d361ac2a9291750beda8a0",
+    "tests_objective_audit.py": "c20e4aaa9dd6e1189e90a1b51fd754efe7aca5c1a30c5d6c8defb645d3e856f4",
+    "tests_offline.py": "c3c6f5ddf75d8a4f479e28a8b46d342499b441a59f23ae793de582bc13229331",
+    "tests_parallel.py": "c26b29ce25571816fc73076777380806d10a7ec235e3ce3add3b2160153ab0d4",
+    "tests_runtime.py": "62ec640262a4ac886aea67b7316ea3404f4d86460477bd6c9e8d64d433e4432a",
+    "tests_uncertainty.py": "fe2413b0769b63403f2388500216d4abe8e4f0f7da5e42a16be8f7616b1654c3",
+    "trace_reader.py": "5a92280642f72d84e8b86ece9ecadae0324b0df6de815002957342b61df79233",
+    "uncertainty.py": "6ed7b620324ddfff9ab892032b49b345459b04ae18d3776c44593046a451c8ee",
+    "uncertainty_analysis.py": "4dadabe84402e22eccbeee71813ece34942c1324312fe1027525c55bdc172be0",
+    "uncertainty_offline.py": "0457538c23990963b6662d5da8ec91db4162449669198889f4bec2276f6b508a",
+    "uncertainty_protocol.py": "ca58b92d9d2931bec79cf7a59ce6e8254f97af1cf96ab7a3719b3a91f89d788e"
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 235" role="img" aria-label="Monitor triad">
+<rect width="600" height="235" rx="12" fill="#0d1927"/>
+<path d="M300 50 L139 179 H461 Z" stroke="#69d6c1" stroke-width="2" fill="none"/>
+<g fill="#eef4f8" font-family="sans-serif" text-anchor="middle" font-size="18">
+<text x="300" y="30">Judgment certainty</text><text x="139" y="211">Investigative persistence</text>
+<text x="461" y="211">Termination propensity</text><text fill="#f3b35b" x="300" y="139">Monitor</text>
+</g></svg>
