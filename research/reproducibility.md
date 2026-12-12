@@ -41,7 +41,7 @@ Historical guides inside source folders predate results and mention old notebook
 
 ## Historical execution boundary
 
-Read [preliminary](../experiments/preliminary/README.md), [Study 2A](../experiments/study-2/README.md) or [Study 1](../experiments/study-1/README.md) first. In a new Colab CPU runtime place a trusted checkout at the location indicated in the first cell. Run all defaults to a preview. The research inputs and credentials are absent. No live path was tested for publication.
+Read [preliminary](../experiments/preliminary/README.md), [Study 2A](../experiments/study-2/README.md) or [Study 1](../experiments/study-1/README.md) first. In a new Colab CPU runtime place a trusted checkout at the location indicated in the first cell. Run all defaults to a read-only preview of selected published counts from results/summary.json. The research inputs and credentials are absent. No live path was tested for publication.
 
 Live use requires changing ENABLE_RUN and explicitly setting TARA_LIVE_SANDBOX to the acknowledgment string in the first cell. Configure a new run ID, a deliberate positive TARA_BUDGET_USD where applicable, and the listed Colab secrets. The fixed replay has its own scheduled calls. Historical caps are metadata. Modal costs are separate. Set a private persistent output location before paid use. The sanitized local runtime folder is ephemeral. Never upload a populated notebook or checkpoint folder.
 

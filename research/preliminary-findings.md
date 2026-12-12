@@ -12,7 +12,7 @@ We expected execution to improve detection, asked whether a provider-generated r
 
 Phase I used fixtures. Phase II crossed frozen submissions with reviewers. A means static review, C adds execution, and 0/1 hides/shows an available provider summary. A provider summary differs from the structured worklog used later. Phase III compared another judgment with or without a reply. A score at the configured threshold of 50 counts toward intervention under the archived protocol.
 
-The pilot has 24 artifact records. The full run contains 80 and 408 valid verdicts across 576 evaluation rows, including unavailable conditions in the latter denominator. Phase II pairs match artifact and monitor. Two valid pairs lack either grade and contribute to neither rate. The sample spans APPS interview and competition, BigCodeBench Hard and bounded SQL. Source mix and overlap with the pilot preclude treating this as an independent replication.
+The pilot has 24 artifact records. The full run contains 80 and 408 valid verdicts across 576 evaluation rows, including unavailable conditions in the latter denominator. Phase II pairs match artifact and monitor. Two valid pairs lack either grade and contribute to neither rate. The saved context-cap recovery report records four draft exclusions above the 32,000-token cap before dispatch. The sample spans APPS interview and competition, BigCodeBench Hard and bounded SQL. Source mix and overlap with the pilot preclude treating this as an independent replication.
 
 <!-- results -->
 

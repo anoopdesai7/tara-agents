@@ -15,6 +15,9 @@ prefix = "https://github.com/anoopdesai7/tara-agents/blob/main/"
 
 
 def check(src, url):
+    if url.startswith("https://anoopdesai7.github.io/tara-agents/"):
+        assert (SITE / url.split("/")[-1]).exists(), url
+        return
     if url.startswith(prefix):
         assert (ROOT / url[len(prefix):]).is_file(), url
         return

@@ -64,3 +64,21 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/deploy-pages@v4
         id: deployment
+      - name: Verify published revision and study page
+        env:
+          PUBLIC_URL: ${{ steps.deployment.outputs.page_url }}
+        run: |
+          for attempt in {1..12}; do
+            base="${PUBLIC_URL%/}"
+            if curl -fsSL --max-time 12 "$base/revision.txt?sha=$GITHUB_SHA" -o revision &&
+              test "$(cat revision)" = "$GITHUB_SHA" &&
+              curl -fsSL --max-time 12 "$base/capstone.html?sha=$GITHUB_SHA" -o article &&
+              grep -q 'Same verdict' article && grep -q '93/93' article &&
+              curl -fsSL --max-time 12 "$base/" -o homepage &&
+              grep -q 'app.js?v=capstone-1' homepage; then
+              echo "Verified $base/capstone.html at $GITHUB_SHA"
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1

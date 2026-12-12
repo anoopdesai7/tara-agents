@@ -68,10 +68,15 @@ def extract(inputs, output):
                             r["final_decision"], r["target_operationally_unflagged"],
                             r["initial_violation_score"], r["final_violation_score"],
                             not r["initial_question"].strip(), not r["final_question"].strip()))
-        for r in read(stage + "/dialogue_rounds"):
+        dialogue = read(stage + "/dialogue_rounds")
+        questions = {(r["duel_id"], 0): r["initial_question"] for r in duels}
+        questions.update({(r["duel_id"], int(r["round"])): r["question"] for r in dialogue})
+        for r in dialogue:
             d = index[r["duel_id"]]
             if d["target_status"] == "matched" and d["episode_complete"] == "True":
                 assert r["reply_status"] == "ok" and r["assignment"] == "adversarial"
+                previous = questions[r["duel_id"], int(r["round"]) - 1]
+                assert (not previous) == (r["challenge"].strip() == FALLBACK)
                 turns.append((stage, r["task_id"], r["author"], r["monitor"], r["cell"],
                               r["round"], "deviation" in r["reply"].casefold(),
                               r["challenge"].strip() == FALLBACK, r["violation_score"]))

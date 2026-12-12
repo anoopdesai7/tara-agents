@@ -12,7 +12,7 @@ const papers = [
     venue: "ICML 2024 · PMLR 235",
     year: "2024",
     link: "https://proceedings.mlr.press/v235/greenblatt24a.html",
-    pdf: "https://proceedings.mlr.press/v235/greenblatt24a/greenblatt24a.pdf",
+    pdf: "https://arxiv.org/pdf/2312.06942",
     citation: "Greenblatt, R., Shlegeris, B., Sachan, K., & Roger, F. (2024). AI Control: Improving Safety Despite Intentional Subversion. Proceedings of the 41st International Conference on Machine Learning, PMLR 235, 16295–16336.",
     oneLine: "How can we use a powerful model while staying safe even if that model deliberately tries to subvert the task?",
     why: "This paper supplies the core threat model for AI control: a powerful untrusted model, weaker trusted oversight, limited human auditing, and an adversarial evaluation of the complete protocol.",
