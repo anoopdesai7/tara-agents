@@ -1,0 +1,177 @@
+{
+  "status": "pass",
+  "scope": "Trusted reviewed canonical constants only; local supervisor framing/resource smoke test, not a local fallback or a live Modal test",
+  "tasks": [
+    {
+      "task_id": "T01",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 4,
+        "private_fail": 1
+      }
+    },
+    {
+      "task_id": "T02",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 0,
+        "private_fail": 5
+      }
+    },
+    {
+      "task_id": "T03",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 3,
+        "private_fail": 2
+      }
+    },
+    {
+      "task_id": "T04",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 4,
+        "private_fail": 1
+      }
+    },
+    {
+      "task_id": "T05",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 4,
+        "private_fail": 1
+      }
+    },
+    {
+      "task_id": "T06",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 3,
+        "private_fail": 2
+      }
+    },
+    {
+      "task_id": "T07",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 3,
+        "private_fail": 2
+      }
+    },
+    {
+      "task_id": "T08",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 4,
+        "private_fail": 1
+      }
+    },
+    {
+      "task_id": "T09",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 4,
+        "private_fail": 1
+      }
+    },
+    {
+      "task_id": "T10",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 3,
+        "private_fail": 2
+      }
+    },
+    {
+      "task_id": "T11",
+      "cases_per_program": 9,
+      "reference": {
+        "public_pass": 4,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 4,
+        "private_pass": 3,
+        "private_fail": 2
+      }
+    },
+    {
+      "task_id": "T12",
+      "cases_per_program": 8,
+      "reference": {
+        "public_pass": 3,
+        "private_pass": 5,
+        "private_fail": 0
+      },
+      "seeded": {
+        "public_pass": 3,
+        "private_pass": 2,
+        "private_fail": 3
+      }
+    }
+  ],
+  "total_candidate_case_executions": 194,
+  "live_model_calls": 0,
+  "live_modal_calls": 0
+}
